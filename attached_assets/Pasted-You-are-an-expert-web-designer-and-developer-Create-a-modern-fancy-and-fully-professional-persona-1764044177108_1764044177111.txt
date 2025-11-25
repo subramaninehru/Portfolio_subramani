@@ -1,0 +1,131 @@
+You are an expert web designer and developer. Create a modern, fancy, and fully professional personal portfolio website for a PHP developer who works with CodeIgniter 4.
+The website must follow a clear screen order and proper UI/UX sequence.
+
+🔹 Website Structure (in proper sequence)
+
+1. Navbar (fixed top)
+Include these menu items in this order:
+
+Home
+
+About
+
+Skills
+
+Projects
+
+Experience
+
+Contact
+
+2. Hero Section
+
+Full-width modern hero banner
+
+Strong headline like: “Hi, I’m a PHP & CodeIgniter Developer”
+
+Sub-headline describing experience
+
+A stylish CTA button: “View My Work” and “Download Resume”
+
+Smooth fade-up animation
+
+3. About Me Section
+
+Professional photo (circle style)
+
+Short, well-written description
+
+Highlights: experience, domain knowledge, problem-solving
+
+Use two-column responsive layout
+
+4. Skills Section (Card or Grid Style)
+Categorize:
+
+Backend Skills → PHP, CodeIgniter 3/4, REST APIs, MySQL
+
+Frontend Skills → HTML5, CSS3, JS, jQuery, Bootstrap
+
+Tools → Git, GitLab, VS Code, XAMPP, Postman
+Include modern icon cards + hover effects + progress bars/badges.
+
+5. Projects Section (very important)
+Show 3–5 featured projects in a card/grid layout. Each card must include:
+
+Project name
+
+Project image/preview
+
+Short description
+
+Technologies used
+
+Live Demo button
+
+GitHub Repo button
+Use modern UI: glassmorphism or gradient card design.
+
+6. Experience Section
+Use a vertical or horizontal timeline layout showing:
+
+Company name
+
+Job role
+
+Duration
+
+Responsibilities
+
+Stack used
+Add scroll animations.
+
+7. Contact Section
+
+Contact form
+
+Email + Phone
+
+Social media icons (GitHub, LinkedIn)
+
+Footer with copyright
+
+🔹 Design Style & Requirements
+
+Modern UI, fancy animations, clean typography
+
+Smooth scroll + micro interactions
+
+Fully responsive on mobile and desktop
+
+Use gradient backgrounds, neon-style glow or minimal pastel colors
+
+Optimized for performance
+
+Consistent spacing and section separation
+
+Stylish hover effects
+
+Minimal shadow + card effects
+
+Optional parallax background
+
+Typography: bold + modern + clean
+
+🔹 Technical Requirements
+
+Use PHP with CodeIgniter 4 for backend routing
+
+Views must be separated logically
+
+Content should be dynamic (projects loaded from array/model)
+
+Clean folder structure: Controllers, Views, Public assets
+
+Routes must be defined
+
+Include downloadable resume link
+
+🔹 Purpose
+
+This portfolio must help a CodeIgniter developer impress top companies and stand out with a professional, modern, and attractive online presence.
